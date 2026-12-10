@@ -8,3 +8,10 @@ arr = array('i', [1,2,3])
 arr = array('i', [1,2,3, '4'])
 
 print(arr[0])  
+
+# Advantages of using array:
+# Operations are faster
+# Memory Efficient
+# Type Enforcement
+
+
